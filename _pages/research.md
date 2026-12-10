@@ -4,22 +4,25 @@ title: "Research"
 permalink: /research/
 author_profile: true
 ---
-My research focuses on **Geometric Analysis**, where one employs techniques from nonlinear elliptic and parabolic PDEs to answer questions in geometry and topology, often motivated by physics. Some of the topics I am interested in are:
-- **Geometric flows** such as Ricci flow or Mean curvature flow.
+My research is in **Geometric Analysis**, where one employs techniques from partial differential equations to understand questions from geometry and topology, often motivated by physics. Some of the topics I am interested in are:
+- **Geometric flows:** Ricci flow, Mean curvature flow, Yang-Mills flow.
 - **Geometric variational problems:** minimal surfaces, spectral geometry, the Yamabe problem and Yang–Mills connections.
-- **General Relativity:** scalar curvature, positive energy theorems and asymptotic foliations.
+- **General Relativity:** scalar curvature geometry, positive energy theorems and the Einstein constraint equations.
 
 ## Publications and preprints
-1. *On the singularity formation of gauge fields coupled to Ricci flow* - [arXiv](https://arxiv.org/abs/2609.27644)
-2. *Regularity of conformal structures on closed 3-manifolds* (joint with Rodrigo Avalos and Albachiara Cogo) - [arXiv](https://arxiv.org/abs/2511.00178)
-3. *Conformal Green functions and Yamabe metrics of Sobolev regularity* (joint with Rodrigo Avalos and Albachiara Cogo) - [arXiv](https://arxiv.org/abs/2507.01674)
-4. *Ancient Solutions to Ricci Flow with Type I curvature growth* (joint with Stephen Lynch) -  [J. Geom. Anal. vol. 34, 119 (2024)](https://link.springer.com/article/10.1007/s12220-024-01558-0)
+1. *Ricci flow from Reshetnyak surfaces* (with Marco Flaim) - [arXiv](https://arxiv.org/abs/2612.02291)
+2. *Bach-flat metrics and global regularity of conformal structures* (with Rodrigo Avalos and Albachiara Cogo) - [arXiv](https://arxiv.org/abs/2610.35257)
+3. *On the singularity formation of gauge fields coupled to Ricci flow* - [arXiv](https://arxiv.org/abs/2609.27644)
+4. *Regularity of conformal structures on closed 3-manifolds* (joint with Rodrigo Avalos and Albachiara Cogo) - [arXiv](https://arxiv.org/abs/2511.00178)
+5. *Conformal Green functions and Yamabe metrics of Sobolev regularity* (with Rodrigo Avalos and Albachiara Cogo) - [arXiv](https://arxiv.org/abs/2507.01674)
+6. *Ancient Solutions to Ricci Flow with Type I curvature growth* (with Stephen Lynch) -  [J. Geom. Anal. vol. 34, 119 (2024)](https://link.springer.com/article/10.1007/s12220-024-01558-0)
 
 ## Selected talks
-- Seminar of Differential Geometry **(IECL Nancy)**: *"Bach-flat metrics and regularity theory of conformal structures"*
+- Séminaire Analyse Harmonique **(Paris-Saclay, 2026)**: *"Ricci flow from Reshetnyak surfaces"*
+- Séminaire de géométrie différentielle **(IECL Nancy, 2026)**: *"Bach-flat metrics and regularity theory of conformal structures"*
 - BeNeLux Mathematical Congress **(Antwerp, 2026)**: *"Regularity of conformal structures and applications in geometry"*
 - Analysis and PDE seminar **(BCAM Bilbao, 2026)**: *"The Yamabe problem for metrics of Sobolev regularity"*
-- Seminaire de Geometrie **(IMJ-PRG Paris, 2026)**: *"Regularity of conformal structures and applications in geometry"*
+- Séminaire de Géométrie **(IMJ-PRG Paris, 2026)**: *"Regularity of conformal structures and applications in geometry"*
 - British Isles Graduate Workshop VI: Minimal Surfaces **(Isle of Wight, 2025)**: *"Classification of genus zero shrinkers"*
 - Geometric Analysis, Differential Geometry and Relativity research seminar **(Tübingen, 2025)**: *"Singularity formation in coupled Ricci and Yang–Mills flow"*
 - Geometry and Topology seminar **(Madison, 2025)**: *"Sobolev conformal structures on closed 3-manifolds"*
