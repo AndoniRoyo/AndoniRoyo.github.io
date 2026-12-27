@@ -27,7 +27,7 @@ body {
 
 
 /* HEADER */
-
+/*
 .site-header {
     padding: 55px 0 25px;
     border-bottom: 1px solid #e8ebef;
@@ -43,6 +43,29 @@ body {
 
 .subtitle {
     margin: 5px 0 25px;
+    color: #687586;
+    font-size: 16px;
+}
+*/
+
+/* HEADER */
+
+.site-header {
+    padding: clamp(30px, 5vw, 55px) 0 25px;
+    border-bottom: 1px solid #e8ebef;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: clamp(28px, 4vw, 36px); /* Scales smoothly on smaller screens */
+    font-weight: 600;
+    letter-spacing: -1px;
+    color: #202b38;
+    line-height: 1.2;
+}
+
+.subtitle {
+    margin: 8px 0 0; /* Cleaned up bottom margin */
     color: #687586;
     font-size: 16px;
 }
