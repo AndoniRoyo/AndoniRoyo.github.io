@@ -166,7 +166,8 @@ section p {
 /* TALKS */
 
 .talk {
-    margin-bottom: 20px;
+    margin-bottom: 25px;
+    padding-left: 18px;
     border-left: 2px solid #dce5ec;
 }
 
