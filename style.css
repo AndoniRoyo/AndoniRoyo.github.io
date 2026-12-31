@@ -163,6 +163,26 @@ section p {
     text-decoration: underline;
 }
 
+/* TALKS */
+
+.talk {
+    margin-bottom: 20px;
+}
+
+.talk h3 {
+    margin: 0 0 3px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #263b50;
+}
+
+.talk p {
+    margin: 0;
+    font-size: 14px;
+    font-style: italic;
+    color: #687586;
+}
+
 /* LINKS */
 
 a {
