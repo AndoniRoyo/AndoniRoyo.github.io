@@ -114,12 +114,15 @@ section p {
 }
 
 .about-photo {
-    flex: 0 0 220px;
+    flex: 0 0 180px;
+    width: 180px;
+    max-width: 180px;
 }
 
 .about-photo img {
     display: block;
     width: 100%;
+    height: auto;
     aspect-ratio: 4 / 5;
     object-fit: cover;
     border-radius: 12px;
