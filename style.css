@@ -100,6 +100,49 @@ section p {
     margin: 8px 0 16px;
 }
 
+/* ABOUT ME LAYOUT */
+
+.about-layout {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-photo {
+    flex: 0 0 220px;
+}
+
+.about-photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* MOBILE ABOUT ME LAYOUT */
+
+@media (max-width: 600px) {
+
+    .about-layout {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .about-photo {
+        width: 180px;
+        flex: none;
+    }
+
+}
+
 
 /* TEACHING ENTRIES */
 
